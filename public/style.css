@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #24476b;
+}
+
+h2 {
+    color: #24476b;
+}
+
+form, .curso {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background-color: #326b9b;
+    color: white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+

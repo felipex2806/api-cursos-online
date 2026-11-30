@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Cursos Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Catálogo de Cursos Online</h1>
+
+<h2>Cadastrar Curso</h2>
+
+<form id="formCurso">
+    <input type="text" id="nome" placeholder="Nome do curso" required>
+    <input type="text" id="instrutor" placeholder="Nome do instrutor" required>
+    <input type="text" id="duracao" placeholder="Duração" required>
+    <input type="text" id="categoria" placeholder="Categoria" required>
+
+    <button type="submit">Cadastrar Curso</button>
+</form>
+
+<h2>Pesquisar Curso</h2>
+
+<input type="text" id="pesquisa" placeholder="Digite o nome do curso">
+<button id="btnPesquisar">Pesquisar</button>
+<button id="btnListar">Listar Todos</button>
+
+<h2>Cursos Cadastrados</h2>
+
+<div id="listaCursos"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
