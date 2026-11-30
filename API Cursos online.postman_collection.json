@@ -1,0 +1,160 @@
+{
+  "info": {
+    "_postman_id": "5f1ef88c-ef9e-4f17-9ab7-0932941ff71e",
+    "name": "API Cursos online",
+    "description": "Esta API permite cadastrar, consultar, pesquisar, editar e excluir cursos. Cada curso possui um ID, nome, instrutor, duração e categoria.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57197465",
+    "_collection_link": "https://go.postman.co/collection/57197465-5f1ef88c-ef9e-4f17-9ab7-0932941ff71e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar cursos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/cursos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cursos"
+          ]
+        },
+        "description": "# Retorna a lista de todos os cursos cadastrados na API.\n\n# Método: GET\n\n# Endpoint: [http://localhost:3000/cursos](http://localhost:3000/vagas)\n\n# Descrição: Retorna todos os cursos cadastrados na API.\n\n# Resposta esperada: 200 OK\n\n# Formato: JSON"
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar curso pelo ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/cursos/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cursos",
+            "1"
+          ]
+        },
+        "description": "# Busca um curso específico através do seu ID.\n\n# **Método:** GET\n\n# Endpoint: [http://localhost:3000/cursos/1](http://localhost:3000/vagas/1)\n\n# **Descrição:** Retorna um curso específico pelo identificador.\n\n# **Resposta esperada:** 200 OK\n\n# **Formato:** JSON"
+      },
+      "response": []
+    },
+    {
+      "name": "Cadastrar curso",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nome\": \"Python Básico\",\n    \"instrutor\": \"João Silva\",\n    \"duracao\": \"30 horas\",\n    \"categoria\": \"Programação\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/cursos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cursos"
+          ]
+        },
+        "description": "# Cadastra um novo curso na API, gerando um ID automaticamente.\n\n# **Método:** POST\n\n# **Endpoint:** [http://localhost:3000/curso](http://localhost:3000/vagas)\n\n# **Descrição:** Registra uma novo curso\n\n# **Resposta esperada:** 201 CREATED\n\n# **Formato:** JSON"
+      },
+      "response": []
+    },
+    {
+      "name": "Editar curso",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nome\": \"Java Avançado\",\n    \"instrutor\": \"Carlos Oliveira\",\n    \"duracao\": \"60 horas\",\n    \"categoria\": \"Programação\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/vagas/1796001677339",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "vagas",
+            "1796001677339"
+          ]
+        },
+        "description": "# Atualizar um curso\n\n# **Método:** PUT\n\n# **Endpoint:** [http://localhost:3000/curso/1](http://localhost:3000/vagas/1)\n\n# **Descrição:** Atualiza as informações de um curso já cadastrado.\n\n# **Resposta esperada:** 200 OK\n\n# **Formato:** JSON"
+      },
+      "response": []
+    },
+    {
+      "name": "Pesquisa cursos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/vagas/buscar?cargo=py",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "vagas",
+            "buscar"
+          ],
+          "query": [
+            {
+              "key": "cargo",
+              "value": "py"
+            }
+          ]
+        },
+        "description": "# Pesquisa cursos pelo nome informado.\n\n# **Método:** GET\n\n# **Endpoint:** [http://localhost:3000/cursos/buscar?nome=java](http://localhost:3000/vagas/buscar?cargo=)\n\n# Descrição: Filtra cursos conforme informado.\n\n# **Resposta esperada:** 200 OK\n\n# **Formato:** JSON"
+      },
+      "response": []
+    },
+    {
+      "name": "Excluir curso",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/vagas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "vagas",
+            "1"
+          ]
+        },
+        "description": "# Deletar um curso\n\n# **Método:** DELETE\n\n# **Endpoint:** [http://localhost:3000/curso/1](http://localhost:3000/vagas/1)\n\n# Descrição: Remove um curso pelo identificador.\n\n# **Resposta esperada:** 200 OK\n\n# **Formato:** JSON"
+      },
+      "response": []
+    }
+  ]
+}
